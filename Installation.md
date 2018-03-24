@@ -2,10 +2,11 @@
 
 Zur Installation des Skills braucht man:
 - Einen Server auf dem man etwas Installieren kann (_Ich gehe hier von Linux aus kann aber theoretisch auch Windows sein_)
-- Der Server muss vom Internet über HTTPS erreichbar sein (_Ich empfehle den WebServer [Nginx](http://nginx.org/en/download.html))
+- Der Server muss vom Internet über HTTPS erreichbar sein (_Ich empfehle den WebServer [Nginx](http://nginx.org/en/download.html)_)
 - Eine Datenbank auf [MariaDB](https://downloads.mariadb.org/) oder [MySql](https://www.mysql.com/downloads/) (_Ich empfehle MariaDB_)
 - Die Sprache [Go](https://golang.org/dl/) muss auf dem Server installiert sein
 - Entweder hat der Server auf dem der Skill läuft zugriff auf die Musikdateien oder man braucht einen 2. Server mit einem WebServer der zugriff hat.
+-  Ein [Amazon Developer Konto (Kostenlos)](https://developer.amazon.com)
 
 Installation des Skills:
 - Runter laden der Sourcen und ggf. entpacken
@@ -25,3 +26,5 @@ Anpassen des Webservers:
 Scannen der eigenen lokalen Musiksammlung:
 - Konfiguration für den Scanner erstellen
 - Scanner laufen lassen zum füllen der Datenbank
+
+Bei Amazon muss man den Skill über ein Developer Konto anmelden!
