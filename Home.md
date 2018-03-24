@@ -1,6 +1,6 @@
 # Alexa-Radio
 
-**--- Deutsch ---**
+## Deutsch
 
 Amazon Echo/Alexa Skill zum abspielen von Musik von einem NAS / Webserver
 **Der Skill ist noch in der Entwicklung und hat noch nicht alle Funktionen.**
@@ -11,7 +11,7 @@ Amazon Echo/Alexa Skill zum abspielen von Musik von einem NAS / Webserver
 
 Die Bilder für den Skill sind von "ypf" (<http://ypf.deviantart.com/art/icon-for-transformers-61630983>) (<https://www.iconfinder.com/icons/31262/music_my_icon>)
 
-**--- English ---**
+## English
 
 Amazon Echo/Alexa Skill to play music from a NAS / webserver
 **Skill is still in development and not is not feature complete.**
