@@ -1,4 +1,4 @@
-Hier aktuell nur eine Kurzfassung:
+**Hier aktuell nur eine Kurzfassung!**
 
 Zur Installation des Skills braucht man:
 - Einen Server auf dem man etwas Installieren kann (_Ich gehe hier von Linux aus kann aber theoretisch auch Windows sein_)
@@ -8,20 +8,20 @@ Zur Installation des Skills braucht man:
 - Entweder hat der Server auf dem der Skill läuft zugriff auf die Musikdateien oder man braucht einen 2. Server mit einem WebServer der zugriff hat.
 
 Installation des Skills:
-- Runterladen der Sourcen und ggf. entpacken
-- Erzeugen der Ausführbaren Datein mittels build.sh (_Erzeugt ein "bin" Unterverzeichniss wo die Ausführbaren Dateien danach liegen. Der Skill ist die Datei "radio"_)
-- Erzeugen und anpassen der Configdatei
-- Init Script zum Automatischem start des Skills beim reboot schreiben und aktivieren (_im util Ordner liegt ein Beispiel für FreeBSD [freebsd_init], Beispiele für andere Distibutionen kommen später_)
+- Runter laden der Sourcen und ggf. entpacken
+- Erzeugen der Ausführbaren Dateien mittels build.sh (_Erzeugt ein "bin" Unterverzeichniss wo die Ausführbaren Dateien danach liegen. Der Skill ist die Datei "radio"_)
+- Erzeugen und anpassen der Konfiguration
+- Init Script zum Automatischem Start des Skills beim Reboot schreiben und aktivieren (_im util Ordner liegt ein Beispiel für FreeBSD [freebsd_init], Beispiele für andere Distributionen kommen später_)
 
-Vorbereiten der Datanbank:
+Vorbereiten der Datenbank:
 - Anlegen einer eigenen Datenbank
-- Anlegen eines Datanbanknutzers mit Passwort
-- Dem neuen Datanbanknutzer Rechte auf die neue Datanbank geben
-- Anlegen der Datanbankstruktur mittels dem Script sql/create.sql
+- Anlegen eines Datenbanknutzers mit Passwort
+- Dem neuen Datenbanknutzer Rechte auf die neue Datenbank geben
+- Anlegen der Datenbankstruktur mittels dem Script sql/create.sql
 
 Anpassen des Webservers:
-- Configuration des Webservers so anpassen das der Skill unter HTTPS mit einem gültigem Zertifikat erreichbar ist (_Ein Beispiel für Nginx liegt unter util/nginx_external.conf und util/nginx_internal.conf_)
+- Konfiguration des Webservers so anpassen das der Skill unter HTTPS mit einem gültigem Zertifikat erreichbar ist (_Ein Beispiel für Nginx liegt unter util/nginx_external.conf und util/nginx_internal.conf_)
 
 Scannen der eigenen lokalen Musiksammlung:
-- Configdatei für den Scanner erstellen
+- Konfiguration für den Scanner erstellen
 - Scanner laufen lassen zum füllen der Datenbank
