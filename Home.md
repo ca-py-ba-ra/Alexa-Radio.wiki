@@ -9,7 +9,7 @@ Amazon Echo/Alexa Skill zum abspielen von Musik von einem NAS / Webserver
 - [Beschreibung](https://github.com/waringer/Alexa-Radio/wiki/Beschreibung)
 - [Installation](https://github.com/waringer/Alexa-Radio/wiki/Installation)
 
-Das Skill Bild ist von "[ypf](https://www.iconfinder.com/icons/31262/music_my_icon)"
+Das Skill Bild ist von "[ypf](http://ypf.deviantart.com/art/icon-for-transformers-61630983)"
 
 ## English
 
@@ -19,4 +19,4 @@ Amazon Echo/Alexa Skill to play music from a NAS / webserver
 - [Conception](https://github.com/waringer/Alexa-Radio/wiki/Conception)
 - [Description](https://github.com/waringer/Alexa-Radio/wiki/Description)
 
-Skill image from "[ypf](https://www.iconfinder.com/icons/31262/music_my_icon)"
+Skill image from "[ypf](http://ypf.deviantart.com/art/icon-for-transformers-61630983)"
