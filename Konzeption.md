@@ -1,7 +1,7 @@
 Die Musik liegt auf einem NAS und wird über einen Webserver bereitgestellt.
 Dem Echo wird über den Skill der Link zur der Musik auf dem Webserver geliefert, dieser Spielt die Musik ab.
 
-![](https://github.com/waringer/Playground/blob/master/alexa-radio.png)
+[![](https://github.com/waringer/Playground/blob/master/alexa-radio.png)](https://sketchboard.me/FAXxq2ykfTUC#/)
 
 Benötigt wird:
 
