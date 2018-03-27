@@ -10,6 +10,9 @@ Diese Anleitung ist noch unvollständig und freut sich über jede Verbesserung!
 
 ### Installation des Skills:
 - Runter laden der Sourcen und ggf. entpacken
+
+`git clone https://github.com/waringer/Alexa-Radio.git`
+
 - Erzeugen der Ausführbaren Dateien mittels build.sh (_Erzeugt ein "bin" Unterverzeichnis wo die Ausführbaren Dateien danach liegen. Der Skill ist die Datei "radio"_)
 - Erzeugen und anpassen der Konfiguration
 - Init Script zum Automatischem Start des Skills beim Reboot schreiben und aktivieren (_im util Ordner liegt ein Beispiel für FreeBSD [freebsd_init], Beispiele für andere Distributionen kommen später_)
