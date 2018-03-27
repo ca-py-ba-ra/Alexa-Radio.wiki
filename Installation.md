@@ -1,4 +1,4 @@
-**Hier aktuell nur eine Kurzfassung!**
+Diese Anleitung ist noch unvollständig und freut sich über jede Verbesserung!
 
 ### Zur Installation des Skills braucht man:
 - Einen Server auf dem man etwas Installieren kann (_Ich gehe hier von Linux aus kann aber theoretisch auch Windows sein_)
@@ -10,7 +10,7 @@
 
 ### Installation des Skills:
 - Runter laden der Sourcen und ggf. entpacken
-- Erzeugen der Ausführbaren Dateien mittels build.sh (_Erzeugt ein "bin" Unterverzeichniss wo die Ausführbaren Dateien danach liegen. Der Skill ist die Datei "radio"_)
+- Erzeugen der Ausführbaren Dateien mittels build.sh (_Erzeugt ein "bin" Unterverzeichnis wo die Ausführbaren Dateien danach liegen. Der Skill ist die Datei "radio"_)
 - Erzeugen und anpassen der Konfiguration
 - Init Script zum Automatischem Start des Skills beim Reboot schreiben und aktivieren (_im util Ordner liegt ein Beispiel für FreeBSD [freebsd_init], Beispiele für andere Distributionen kommen später_)
 
