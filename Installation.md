@@ -6,7 +6,7 @@ Diese Anleitung ist noch unvollständig und freut sich über jede Verbesserung!
 - Eine Datenbank auf [MariaDB](https://downloads.mariadb.org/) oder [MySql](https://www.mysql.com/downloads/) (_Ich empfehle MariaDB_)
 - Die Sprache [Go](https://golang.org/dl/) muss auf dem Server installiert sein
 - Entweder hat der Server auf dem der Skill läuft zugriff auf die Musikdateien oder man braucht einen 2. Server mit einem WebServer der zugriff hat.
--  Ein [Amazon Developer Konto (Kostenlos)](https://developer.amazon.com)
+-  Ein [Amazon Developer Konto (Kostenlos)](https://developer.amazon.com/alexa/)
 
 ### Installation des Skills:
 - Runter laden der Sourcen und ggf. entpacken
