@@ -3,5 +3,5 @@ Wenn ein Titel abgespielt werden soll, liefert der Skill einen Link auf den exte
 Der Umweg über den externen Webserver ist leider nötig da Amazon keine Rückgaben akzeptiert die auf nicht öffentliche Resourcen zeigen. Amazon prüft scheinbar die IP Adresse des Webservers auf dem die Musik liegt und blockt aktiv alles was in einem Privatem IP Netz liegt. Der Echo selber prüft aber nicht und folgt einfach dem Redirect.
 
 Das Projekt besteht aktuell aus 2 Teilen:
-* [radio.go](https://github.com/waringer/Alexa-Radio/wiki/radio) - dem eigentlichen Skill
-* [scanner.go](https://github.com/waringer/Alexa-Radio/wiki/scanner) - Tool zum katalogisieren der Musikdateien in der Datenbank
+* [radio.go](radio) - dem eigentlichen Skill
+* [scanner.go](scanner) - Tool zum katalogisieren der Musikdateien in der Datenbank

@@ -5,7 +5,7 @@ Parameter:
 * -v
     * Anzeigen der Version, scanner wird nicht gestartet!
 * -c conf.file
-    * Definieren einer alternativen [Konfigurationsdatei](https://github.com/waringer/Alexa-Radio/wiki/Konfiguration), Default:radio.conf.
+    * Definieren einer alternativen [Konfigurationsdatei](Konfiguration), Default:radio.conf.
 * -e
     * Datenbanktabellen vor dem füllen, leeren.
 * -s

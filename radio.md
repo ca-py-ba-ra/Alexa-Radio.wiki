@@ -5,7 +5,7 @@ Parameter:
 * -v
     * Anzeigen der Version, skill wird nicht gestartet!
 * -c conf.file
-    * Definieren einer alternativen [Konfigurationsdatei](https://github.com/waringer/Alexa-Radio/wiki/Konfiguration), Default:radio.conf, wird die Datei nicht gefunden wird sie mit Beispieldaten erstellt.
+    * Definieren einer alternativen [Konfigurationsdatei](Konfiguration), Default:radio.conf, wird die Datei nicht gefunden wird sie mit Beispieldaten erstellt.
 
 ### Funktionsumfang
 Der Skill versteht die folgenden eigenen Kommandos:
