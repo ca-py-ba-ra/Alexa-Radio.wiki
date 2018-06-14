@@ -24,7 +24,6 @@ Die Konfigurationsdatei ist im Json Format und enthält die folgenden Parameter 
     * IP oder Name des Datenbank Servers. Default:localhost
 * scannerConfiguration
     * Liste der Konfigurationen der Verzeichnisse in dem der Scanner nach Dateien sucht.
-    * **Genaue Beschreibung folgt**
     * *Wird nur für den Scanner verwendet*
 
 Ein Element der Scannerconfiguration enthält die folgenden Parameter:
@@ -55,5 +54,20 @@ Ein Element der Scannerconfiguration enthält die folgenden Parameter:
         * "*.flac":true*
         * "*.ogg":true*
 * pathIncludes
+    * Liste der Verzeichnisse die Rekrusiv nach Musikdateien durchsucht werden.
+    * Default:*/*
 * pathExcludes
+    * Liste der Verzeichnisse die NICHT nach Musikdateien durchsucht werden.
+    * Default:leer
 * tagExtractors
+    * Definition der Regular Expressions die verwendt werden wenn "*useTags*" "*false*" ist, oder keine Tags aus einer Datei gelesen werden kann.
+    * Zuerst wird die Pfadtief angegeben und dann die RegEx die zum Extrahieren der Tags verwendet werden soll. Es können die folgenden Tags als Parameter über die RegEx ermittelt werden:
+        * artist
+        * album
+        * filename
+    * Aufgrund des Json Formats müssen die Zeichen "*<*" und "*>*" kodiert werden:
+        * \u003c entspricht <
+        * \u003e entspricht >
+    * Default:
+        * "2": ".*\\/(?P\u003cartist\u003e.*)\\/(?P\u003calbum\u003e.*)\\/(?P\u003cfilename\u003e.*)"
+        * "3": ".*\\/(?P\u003cartist\u003e.*)\\/(?P\u003calbum\u003e.*)\\/.*\\/(?P\u003cfilename\u003e.*)"

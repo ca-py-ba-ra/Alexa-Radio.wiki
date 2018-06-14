@@ -13,8 +13,8 @@ Diese Anleitung ist noch unvollständig und freut sich über jede Verbesserung!
 
 `git clone https://github.com/waringer/Alexa-Radio.git`
 
-- Erzeugen der Ausführbaren Dateien mittels build.sh (_Erzeugt ein "bin" Unterverzeichnis wo die Ausführbaren Dateien danach liegen. Der Skill ist die Datei "radio"_)
-- Erzeugen und anpassen der Konfiguration
+- Erzeugen der Ausführbaren Dateien mittels build.sh (_Erzeugt ein "bin" Unterverzeichnis wo die Ausführbaren Dateien danach liegen. Der Skill ist die Datei "radio"._)
+- Erzeugen und anpassen der Konfiguration (_radio.conf_) im bin Verzeichnis. Eine Beispielkonfiguration ist im radio Verzeichnis mit dem Namen "radio.conf" zu vorhanden. Die Beschreibung der Konfigurationsdatei ist [hier](https://github.com/waringer/Alexa-Radio/wiki/Konfiguration) zu finden.
 - Init Script zum Automatischem Start des Skills beim Reboot schreiben und aktivieren (_im util Ordner liegt ein Beispiel für FreeBSD [freebsd_init], Beispiele für andere Distributionen kommen später_)
 
 ### Vorbereiten der Datenbank:
