@@ -15,7 +15,12 @@ Diese Anleitung ist noch unvollständig und freut sich über jede Verbesserung!
 
 - Erzeugen der Ausführbaren Dateien mittels build.sh (_Erzeugt ein "bin" Unterverzeichnis wo die Ausführbaren Dateien danach liegen. Der Skill ist die Datei "radio"._)
 - Erzeugen und anpassen der Konfiguration (_radio.conf_) im bin Verzeichnis. Eine Beispielkonfiguration ist im radio Verzeichnis mit dem Namen "radio.conf" zu vorhanden. Die Beschreibung der Konfigurationsdatei ist [hier](Konfiguration) zu finden.
-- Init Script zum Automatischem Start des Skills beim Reboot schreiben und aktivieren (_im util Ordner liegt ein Beispiel für FreeBSD [freebsd_init], Beispiele für andere Distributionen kommen später_)
+- Init Script zum Automatischem Start des Skills beim Reboot schreiben und aktivieren. Beispiele liegen im util Ordner.
+    - _FreeBSD_: Die Datei freebsd_init als '_alexa_radio_' nach '_/usr/local/etc/rc.d/_' kopieren und in die Datei '_/etc/rc.conf_' die Zeile '_alexa_radio_enable="YES"_' einfügen.
+    - _Linux mit SystemD_: Die Datei '_systemd_init_' als '_alexa-radio.service_' nach '_/etc/systemd/system/_' kopieren. und die folgenden befehle als root ausführen:
+        - _systemctl daemon-reload_
+        - _systemctl enable alexa-radio.service_
+    - Der Service kann dann mittels '_service alexa-radio start_' gestartet werden.
 
 ### Vorbereiten der Datenbank:
 - Anlegen einer eigenen Datenbank
