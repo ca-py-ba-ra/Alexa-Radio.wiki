@@ -64,10 +64,13 @@ Ein Element der Scannerconfiguration enthält die folgenden Parameter:
     * Zuerst wird die Pfadtief angegeben und dann die RegEx die zum Extrahieren der Tags verwendet werden soll. Es können die folgenden Tags als Parameter über die RegEx ermittelt werden:
         * artist
         * album
-        * filename
-    * Aufgrund des Json Formats müssen die Zeichen "*<*" und "*>*" kodiert werden:
-        * \u003c entspricht <
-        * \u003e entspricht >
-    * Default:
-        * "2": ".*\\/(?P\u003cartist\u003e.*)\\/(?P\u003calbum\u003e.*)\\/(?P\u003cfilename\u003e.*)"
-        * "3": ".*\\/(?P\u003cartist\u003e.*)\\/(?P\u003calbum\u003e.*)\\/.*\\/(?P\u003cfilename\u003e.*)"
+        * albumid
+        * trackid
+        * track
+    * Default: (_aktuell nicht funktionsfähig - **sorry**_)
+        * `"2": ".*\\/(?P\u003cartist\u003e.*)\\/(?P\u003calbum\u003e.*)\\/(?P\u003cfilename\u003e.*)"`
+        * `"3": ".*\\/(?P\u003cartist\u003e.*)\\/(?P\u003calbum\u003e.*)\\/.*\\/(?P\u003cfilename\u003e.*)"`
+    * Beispiel:
+        *  `"0": ".*\\/(?P<artist>.*)\\/((?P<trackid>\\d*)[\\s-_\\.]*)?(?P<track>.*)\\..*"`
+        *  `"1": ".*\\/(?P<artist>.*)\\/((?P<albumid>\\d{4,6})\\s-\\s)?(?P<album>.*)\\/((?P<trackid>\\d*)[\\s-_\\.]*)?(?P<track>.*)\\..*"`
+        *  `"2": ".*\\/(?P<artist>.*)\\/.*\\/((?P<albumid>\\d{4,6})\\s-\\s)?(?P<album>.*)\\/((?P<trackid>\\d*)[\\s-_\\.]*)?(?P<track>.*)\\..*"`
