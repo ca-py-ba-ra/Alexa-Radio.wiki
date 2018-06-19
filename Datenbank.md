@@ -1,5 +1,10 @@
 Die Datenbank für den Skill besteht aktuell aus 
 * 5 Tabellen
+
+        ArtisT --> AlbuM --> TracK --> ActualPlaying  
+                                           ^  
+        DeVice ----------------------------|  
+
 * 2 Views 
 * 4 Funktionen
 * 2 StoredProcedures
@@ -16,13 +21,6 @@ Die View "_vTrackinfo_" zeigt diese Infos zusammengefasst an.
 
 In der Tabelle "_ActualPlaying_" wird für jede DeviceID gespeichert was abgespielt werden soll.
 Die View "_vActualPlaylists_" zeigt das ganze etwas zusammengefasst an.
-
-Hier das Datenbankdiagramm:
-
-    ArtisT --> AlbuM --> TracK --> ActualPlaying  
-                                       ^  
-    DeVice ----------------------------|  
-
 
 
 ​ 
