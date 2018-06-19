@@ -17,3 +17,12 @@ Die View "_vTrackinfo_" zeigt diese Infos zusammengefasst an.
 In der Tabelle "_ActualPlaying_" wird für jede DeviceID gespeichert was abgespielt werden soll.
 Die View "_vActualPlaylists_" zeigt das ganze etwas zusammengefasst an.
 
+Hier das Datenbankdiagramm:
+
+    ArtisT --> AlbuM --> TracK --> ActualPlaying  
+                                       ^  
+    DeVice ----------------------------|  
+
+
+
+​ 
