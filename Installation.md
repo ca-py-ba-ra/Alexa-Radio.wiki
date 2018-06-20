@@ -58,7 +58,7 @@ Diese Anleitung ist noch unvollständig und freut sich über jede Verbesserung!
     - Skill Name: "_Network Music Player_" - Der Anzeige-Name des Skills bei Amazon
     - Skill created will default to: "_German_" - Die Sprache des Skills
     - Skill Model: "_Custom_" - Das ist ein Custom Skill
-    - Invocation Name: "_m c p_" - So wird der Skill von euch angesprochen (Ich hab Ihn M.C.P. genennt)
+    - Invocation Name: "_m c p_" - So wird der Skill von euch angesprochen (Ich hab Ihn M.C.P. genannt)
     - Interaction Model -> JSON Editor: AmazonSkill/Model.json hochladen
     - Interfaces: Audio Player einschalten, alles andere aus
     - Endpoint: HTTPS -> Default Region: "https://your.domain.tld/echo/radio
