@@ -40,6 +40,10 @@ Ein Element der Scannerconfiguration enthält die folgenden Parameter:
     * "*true*" oder "*false*"
     * Default:*false*
     * Wenn *true*, bei Dateien die nicht mehr existieren den ensprechenden Datenbank Eintrag löschen.
+* importComments
+    * "*true*" oder "*false*"
+    * Default:*false*
+    * Wenn *true* werden wenn "*useTags*" auch "*true*" ist, der Kommentar aus den ID3 Tags zusätzlich importiert.
 * localBasePath
     * Basis Pfad in dem gesucht wird wenn "*fileAccessMode*" "*local*" ist.
 * nfsServer
