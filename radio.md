@@ -13,7 +13,7 @@ Der Skill versteht die folgenden eigenen Kommandos:
 * Musik
   * Setzt die Wiedergabe der aktuellen Playlist für das aktuelle Gerät fort
 * Suche [Suchbegriff]
-  * Sucht in der Bibliothek alle Künstler, Alben und Titel die auf den Suchbegriff passen und erstellt damit eine neue Playlist.
+  * Sucht in der Bibliothek alle Künstler, Alben, Titel und Inhalte von MP3 Kommentaren die auf den Suchbegriff passen und erstellt damit eine neue Playlist.
   * Die Playlist wird sofort abgespielt
 * Was läuft gerade
 * Was ist das
