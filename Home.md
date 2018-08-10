@@ -11,6 +11,8 @@ Amazon Echo/Alexa Skill zum abspielen von Musik von einem NAS / Webserver
 
 Das Skill Bild ist von "[ypf](http://ypf.deviantart.com/art/icon-for-transformers-61630983)"
 
+Eine Anleitung für die Installation und Inbetriebnahme des Skill ist bei [Holger Hasenmüller](https://h-blogx.hasenmueller.de/mit-amazon-echo-lokale-musik-hoeren/) zu finden. Ich danke vielmals für das erstellen dieser Anleitung!
+
 ## English
 
 Amazon Echo/Alexa Skill to play music from a NAS / webserver
