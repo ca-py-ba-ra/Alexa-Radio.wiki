@@ -1,3 +1,5 @@
+# Konzeption
+
 Die Musik liegt auf einem NAS und wird über einen Webserver bereitgestellt.
 Dem Echo wird über den Skill der Link zur der Musik auf dem Webserver geliefert, dieser Spielt die Musik ab.
 

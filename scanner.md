@@ -1,14 +1,16 @@
+# Scanner
+
 scanner.go - Tool zum katalogisieren der Musikdateien in der Datenbank
 
 Parameter:
 
 * -v
-    * Anzeigen der Version, scanner wird nicht gestartet!
+  * Anzeigen der Version, scanner wird nicht gestartet!
 * -c conf.file
-    * Definieren einer alternativen [Konfigurationsdatei](Konfiguration), Default:radio.conf.
+  * Definieren einer alternativen [Konfigurationsdatei](Konfiguration), Default:radio.conf.
 * -e
-    * Datenbanktabellen vor dem füllen, leeren.
+  * Datenbanktabellen vor dem füllen, leeren.
 * -s
-    * Lauf simulieren, keine änderung der Datenbank.
+  * Lauf simulieren, keine änderung der Datenbank.
 * -u
-    * Einträge in der Datenbank aktualisieren. Ansonsten werden nur neue oder gelöschte Dateien bearbeitet.
+  * Einträge in der Datenbank aktualisieren. Ansonsten werden nur neue oder gelöschte Dateien bearbeitet.
